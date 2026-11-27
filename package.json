@@ -1,0 +1,14 @@
+{
+  "name": "mongodb-neo4j-migration",
+  "version": "1.0.0",
+  "description": "Migracion de datos desde MongoDB hacia Neo4j utilizando Node.js",
+  "main": "src/migrar.js",
+  "scripts": {
+    "start": "node src/migrar.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.0.0",
+    "neo4j-driver": "^5.0.0",
+    "dotenv": "^16.0.0"
+  }
+}

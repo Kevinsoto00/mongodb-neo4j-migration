@@ -1,0 +1,13 @@
+node_modules/
+.env
+*.bson
+*.log
+.DS_Store
+
+# Archivos de datos originales
+act-grupal-*.json
+openDataLocalesMadrid.json
+tweets.metadata.json
+
+*.bson
+src/migrar_original.js
